@@ -1,0 +1,38 @@
+# Core dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+
+# Database
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# LLM APIs
+google-generativeai==0.3.2
+groq==0.4.1
+
+# Vision
+requests==2.31.0
+Pillow==10.2.0
+pyautogui==0.9.54
+
+# Browser Automation
+selenium==4.17.2
+webdriver-manager==4.0.1
+
+# UI Automation
+uiautomation==2.0.18
+
+# Code Execution
+nbformat==5.9.2
+nbclient==0.9.0
+
+# Universal Observer - God Mode
+psutil==5.9.8
+GPUtil==1.4.0
+pywin32==306  # Windows only (for service & system access)
+wmi==1.5.1    # Windows only (for hardware info)
+
+# Optional
+piper-tts==1.2.0  # For TTS

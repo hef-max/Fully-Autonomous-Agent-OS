@@ -1,0 +1,8 @@
+node_modules
+.venv
+.vscode
+__pycache__
+.github
+animations perlicia
+models-perlicia
+backend

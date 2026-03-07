@@ -1,0 +1,19 @@
+# API Keys
+GROQ_API_KEY=
+GEMINI_API_KEY=
+MOONDREAM_API_KEY=
+
+# Database
+DATABASE_URL=
+
+# Agent Config
+WORKSPACE_PATH=./agent_workspace
+PERMISSION_LEVEL=ADVANCED
+USE_TTS=False
+
+# TTS Model Path
+PIPER_MODEL_PATH=
+
+# LLM Models
+GEMINI_MODEL=gemini-2.5-flash
+GROQ_MODEL=llama-3.3-70b-versatile
